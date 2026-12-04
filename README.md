@@ -21,14 +21,14 @@ No hard feelings if my zsh looks better than yours.
 <a href="mailto:Antiope.Tristan01.pro@gmail.com"><img alt="Gmail" src="https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white" /></a>
 <a href="cv/Tristan-Antiope-CV-EN.pdf"><img alt="CV" src="assets/badges/cv.svg" /></a><br clear="right">
 
-<p align="center"><img width="100%" height="1" alt="" src="assets/divider-red.svg" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img width="100%" height="1" alt="" src="assets/divider-light.svg" /></picture></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <img width="830" alt="Tech stack. Infra and GitOps: Kubernetes, Helm, Argo CD, Docker, Terraform, GitHub Actions, Velero. Observability: Prometheus, Grafana, Loki, Tempo, Pyroscope, OpenTelemetry, Datadog. Cloud and languages: GCP, AWS, Python, Go, TypeScript, Bash, Linux. Security: SonarQube, Trivy, Snyk, Sealed Secrets, Infisical, Auth0. Platform: Backstage, ToolHive. AI and agents: Claude, Claude Code, Codex, DeepSeek, LangGraph, Langfuse, n8n, MCP." src="assets/stack-light.svg">
 </picture>
 
-<p align="center"><img width="100%" height="1" alt="" src="assets/divider-red.svg" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img width="100%" height="1" alt="" src="assets/divider-light.svg" /></picture></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/label-certifications-dark.svg">
@@ -40,7 +40,7 @@ No hard feelings if my zsh looks better than yours.
   <a href="https://www.credly.com/badges/100078ba-bf1c-4c75-b3b5-401cb6307286/public_url"><img align="middle" width="96" alt="Datadog Certified: Datadog Fundamentals" src="https://images.credly.com/images/c953c302-f29b-4f29-a449-f070b800fca0/blob" /></a>
 </p>
 
-<p align="center"><img width="100%" height="1" alt="" src="assets/divider-red.svg" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img width="100%" height="1" alt="" src="assets/divider-light.svg" /></picture></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/label-open-source-dark.svg">
@@ -92,7 +92,7 @@ Opens internal tools to claude.ai and Claude Code, behind company SSO.
 - **Audit**: every tool call logged per user
 - **Lean context**: ToolHive lets assistants find tools on demand instead of loading them all
 
-<p align="center"><img width="100%" height="1" alt="" src="assets/divider-red.svg" /></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/divider-dark.svg"><img width="100%" height="1" alt="" src="assets/divider-light.svg" /></picture></p>
 
 <p align="center">
   <picture>
